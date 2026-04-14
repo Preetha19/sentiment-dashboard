@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.angular/
+
+# Environment files with real secrets (uncomment if you add API keys)
+# src/environments/environment.ts
+# src/environments/environment.prod.ts
+
+# Coverage
+coverage/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Cache
+.npm
+.eslintcache
